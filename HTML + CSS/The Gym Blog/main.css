@@ -55,20 +55,6 @@ nav {
     transition: all 0.3s ease-in-out;
 }
 
-
-
-.bitcount-prop-single-<uniquifier> {
-  font-family: "Bitcount Prop Single", system-ui,
-  font-optical-sizing: auto,
-  font-weight: <weight>,
-  font-style: normal,
-  font-variation-settings:
-    "slnt" 0,
-    "CRSV" 0.5,
-    "ELSH" 0,
-    "ELXP" 0
-}
-
 .pricing {
     width: 100%;
     border-collapse: collapse;
@@ -78,3 +64,99 @@ nav {
     text-align: left;
 }
 
+
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3% 0;
+}
+
+.content {
+    width: 40%;
+    display: block;
+
+}
+
+.content .blog-list {
+    display: grid;
+    grid-column: auto;
+    gap: 30px;
+}
+
+
+/* Blog UI Stylings */
+
+/* Blog profile stylings */
+.blog .user  {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 10px;
+}
+
+.blog .user .prof_pic {
+    width: 30px;
+    height: 30px;
+    overflow: hidden;
+    border-radius: 100%;
+}
+
+.blog .user .prof_pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.blog .user .username {
+    font-weight: 800;
+}
+
+.blog .user .middot {
+    font-size: xx-large;
+}
+
+.blog .user .date {
+    font-size: small;
+}
+
+
+/* Blog img styling */
+.blog .desc {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.blog .desc .blog_pic {
+    width: 500px;
+    overflow: hidden;
+}
+
+.blog .desc .blog_pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* Fills the box proportionally, cropping the edges if needed */
+    object-position: center; /* Keeps the focal point at the center */
+    display: block; /* Removes tiny whitespaces gap under the image. */
+}
+
+
+
+/* Likes and other interactions */
+
+.blog .lower-interactions {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 8%;
+}
+
+.blog .lower-interactions .likes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
