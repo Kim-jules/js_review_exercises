@@ -1,0 +1,20 @@
+main {
+    padding: 4% 4%;
+}
+
+main .head {
+    font-size: x-large;
+    font-weight: 900;
+}
+
+main .exercises ul li {
+    list-style: none;
+}
+
+main .exercises ul li a {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: larger;
+    color: black;
+}
